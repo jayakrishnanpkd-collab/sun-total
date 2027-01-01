@@ -12,7 +12,7 @@
 
 Android 8 or later. ലോഗിൻ ഇല്ലാതെ ഡെമോ പ്ലാന്റുകൾ കാണാം. *Demo plants work without a login.*
 
-Version 6.0
+Version 7.1. പുതിയ പതിപ്പ് വന്നാൽ ആപ്പ് തന്നെ അറിയിക്കും. *The app tells you when a newer version is ready.*
 
 ![Home, energy totals and one plant, with demo data](screens.png)
 
@@ -32,7 +32,7 @@ Brands marked **New** in the app were added recently and may still have faults.
 
 ## Privacy
 
-Logins are stored encrypted on your phone and sent only to the brand's own servers. The app only reads; it cannot change inverter settings. The place you set for a plant is sent to Open-Meteo for the weather.
+Logins are stored encrypted on your phone and sent only to the brand's own servers. The app only reads; it cannot change inverter settings. The place you set for a plant is sent to Open-Meteo for the weather. The app looks at this page for newer versions; nothing about you is sent.
 
 ## Good to know
 

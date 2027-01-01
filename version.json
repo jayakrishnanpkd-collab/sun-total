@@ -1,0 +1,13 @@
+{
+ "code": 18,
+ "name": "7.1",
+ "size": 222129,
+ "sha256": "608efe6d02ab6b2281f0ad0c7448d8729450b2755be75e3ac5a81bf858564565",
+ "new": [
+  "Updates from inside the app",
+  "Full-day curves for GoodWe and DessMonitor, with a plant filter",
+  "Whole history read after sign-in, with import, export and battery",
+  "One unit everywhere (kW and kWh) and a richer Home page",
+  "Correct expected units when a panel size was given in watts"
+ ]
+}
