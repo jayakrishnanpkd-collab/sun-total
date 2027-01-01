@@ -12,7 +12,7 @@
 
 Android 8 or later. ലോഗിൻ ഇല്ലാതെ ഡെമോ പ്ലാന്റുകൾ കാണാം. *Demo plants work without a login.*
 
-Version 7.1. പുതിയ പതിപ്പ് വന്നാൽ ആപ്പ് തന്നെ അറിയിക്കും. *The app tells you when a newer version is ready.*
+Version 7.2. പുതിയ പതിപ്പ് വന്നാൽ ആപ്പ് തന്നെ അറിയിക്കും. *The app tells you when a newer version is ready.*
 
 ![Home, energy totals and one plant, with demo data](screens.png)
 

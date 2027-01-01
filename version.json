@@ -1,13 +1,10 @@
 {
- "code": 18,
- "name": "7.1",
+ "code": 19,
+ "name": "7.2",
  "size": 222129,
- "sha256": "608efe6d02ab6b2281f0ad0c7448d8729450b2755be75e3ac5a81bf858564565",
+ "sha256": "815a9fef6762d5cf84110ffdc4d7f677cf94d93cbe73067a023d7e11f2005a52",
  "new": [
-  "Updates from inside the app",
-  "Full-day curves for GoodWe and DessMonitor, with a plant filter",
-  "Whole history read after sign-in, with import, export and battery",
-  "One unit everywhere (kW and kWh) and a richer Home page",
-  "Correct expected units when a panel size was given in watts"
+  "Right weather, sunrise and expected units when a brand’s cloud has a wrong address for a plant",
+  "The app asks for the place of a plant when it is not known"
  ]
 }
