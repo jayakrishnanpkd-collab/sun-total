@@ -1,10 +1,12 @@
 {
- "code": 19,
- "name": "7.2",
- "size": 222129,
- "sha256": "815a9fef6762d5cf84110ffdc4d7f677cf94d93cbe73067a023d7e11f2005a52",
+ "code": 20,
+ "name": "7.3",
+ "size": 230321,
+ "sha256": "ec6d20dcffaa04965665667a272be1dc679784c87e94d136cc231574bc2e8f5c",
  "new": [
-  "Right weather, sunrise and expected units when a brand’s cloud has a wrong address for a plant",
-  "The app asks for the place of a plant when it is not known"
+  "For installers and families: group plants by home, search them, and open any home as its own dashboard",
+  "One home or several homes, chosen once and changeable in Settings",
+  "Home use is read only from the hybrid or off-grid inverter; on-grid plants add production",
+  "Send a customer the home’s report on WhatsApp"
  ]
 }
